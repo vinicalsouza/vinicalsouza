@@ -2,7 +2,7 @@
 
 **Analista de Suporte de TI | Infraestrutura & Redes, 10+ anos | Desenvolvedor Front-end em formação, HTML, JavaScript e Web Design | Estudante de Sistemas para Internet na Fatec São Roque.**
 
-## 👨‍💻 Sobre mim
+## 🧑‍💻 Sobre mim
 
 Sou Analista de Suporte de TI com mais de 10 anos de experiência em Infraestrutura e Redes.
 
@@ -29,7 +29,17 @@ Atualmente estou em formação como Desenvolvedor Front-end e curso Sistemas par
 
 ## 💼 Experiência
 
-- **Analista de Suporte Jr — Friboi (JBS S/A)** — nov. 2024 — out. 2026 (18/11/2024 — 02/10/2026), Santana de Parnaíba-SP. Experiência anterior, como parte de mais de 10 anos de experiência total em Suporte de TI, Infraestrutura e Redes.
+Atuo em TI desde 2010.
+
+- **Assistente Técnico — Betasoft Informática** — dez/2010–mar/2011
+- **Técnico de TI — Betasoft Informática** — ago/2013–ago/2014
+- **Técnico de Informática — Betasoft Informática (CZHS Informática Ltda)** — ago/2014–set/2018
+- **Técnico de Informática — Autônomo (freelance)** — set/2018–jul/2021
+- **Analista de Suporte Jr — Alumiart Falcão (FJM Ferreira Indústria e Comércio de Alumínio Ltda)** — jul/2021–jun/2023 (05/07/2021–10/06/2023)
+- **Técnico de Informática — Autônomo (freelance)** — jul/2023–out/2023
+- **Analista de TI — Mercado Livre (CD Barueri)** — out/2023–dez/2023, projeto temporário Black Friday
+- **Suporte Técnico de TI — Premium Agrolave** — jan/2024–nov/2024, Santana de Parnaíba-SP
+- **Analista de Suporte Jr — Friboi (JBS S/A)** — nov/2024–out/2026 (18/11/2024–02/10/2026), Santana de Parnaíba-SP, experiência anterior
 
 ## 📬 Contato
 
