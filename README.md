@@ -24,5 +24,8 @@ Atuo em TI desde 2010.
 - [Rocha Imóveis](https://vinicalsouza.github.io/rocha-imoveis/) — site de imobiliária com filtros de imóveis em JavaScript (dez. 2026)
 - [TechFix Assistência Técnica](https://vinicalsouza.github.io/techfix-assistencia/) — site de assistência técnica com simulador de orçamento (dez. 2026)
 - [Point Burger — Cardápio Digital](https://vinicalsouza.github.io/point-burger-cardapio/) — cardápio digital com sacola de pedidos e checkout via WhatsApp (dez. 2026)
+- 
 - [Lenha & Fornalha](https://vinicalsouza.github.io/lenha-e-fornalha/) — site de demonstração para restaurante mineiro rústico (comida de fogão a lenha) (dez. 2026)
 - [terraform-aws-workshop](https://github.com/vinicalsouza/terraform-aws-workshop) — 3 projetos Terraform para AWS feitos no workshop: VPC com EC2 e Nginx, site estático com S3 e CloudFront, e API serverless com Lambda e API Gateway
+
+- [TV Vale](https://vinicalsouza.github.io/tv-vale/) — portal para emissora de TV regional (dez. 2026)
