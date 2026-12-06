@@ -29,3 +29,5 @@ Atuo em TI desde 2010.
 - [terraform-aws-workshop](https://github.com/vinicalsouza/terraform-aws-workshop) — 3 projetos Terraform para AWS feitos no workshop: VPC com EC2 e Nginx, site estático com S3 e CloudFront, e API serverless com Lambda e API Gateway
 
 - [TV Vale](https://vinicalsouza.github.io/tv-vale/) — portal para emissora de TV regional (dez. 2026)
+
+- [Patas & Cia Pet Shop](https://vinicalsouza.github.io/patas-e-cia-petshop/) — site de demonstração para pet shop e clínica veterinária (dez. 2026)
