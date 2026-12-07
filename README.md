@@ -19,6 +19,7 @@
 - [Lenha & Fornalha](https://vinicalsouza.github.io/lenha-e-fornalha/) — site de demonstração para restaurante mineiro rústico (comida de fogão a lenha) (dez. 2026)
 - [TV Vale](https://vinicalsouza.github.io/tv-vale/) — portal para emissora de TV regional (dez. 2026)
 - [Patas & Cia Pet Shop](https://vinicalsouza.github.io/patas-e-cia-petshop/) — site de demonstração para pet shop e clínica veterinária (dez. 2026)
+- [LUMIÈRE Cosméticos Premium](https://vinicalsouza.github.io/lumiere-beauty/) — site de demonstração para cosméticos premium (dez. 2026)
 - [terraform-aws-workshop](https://github.com/vinicalsouza/terraform-aws-workshop) — 3 projetos Terraform para AWS feitos no workshop: VPC com EC2 e Nginx, site estático com S3 e CloudFront, e API serverless com Lambda e API Gateway
 
 ## Trajetória
