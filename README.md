@@ -41,3 +41,18 @@ Atuo em TI desde 2010.
 - **Analista de TI — Mercado Livre (CD Barueri)** — out/2023–dez/2023, projeto temporário Black Friday
 - **Suporte Técnico de TI — Premium Agrolave** — jan/2024–nov/2024, Santana de Parnaíba-SP
 - **Analista de Suporte Jr — Friboi (JBS S/A)** — nov/2024–out/2026 (18/11/2024–02/10/2026), Santana de Parnaíba-SP
+
+
+## 🎓 Desempenho na FATEC — transparência total
+
+Mostro minhas notas porque meu trabalho com clientes é assim: 100% transparente. Boletim parcial do 2º semestre de **Sistemas para Internet — FATEC São Roque**, direto do SIGA (Centro Paula Souza):
+
+<div align="center">
+  <a href="https://vinicalsouza.github.io/blog-vinicius/fatec-transparencia.html">
+    <img src="https://vinicalsouza.github.io/blog-vinicius/assets/selo-fatec.jpg" alt="Selo Desempenho FATEC: nota 10,0 em Prática de Design — Sistemas para Internet, FATEC São Roque (boletim parcial, 2º semestre em curso)" width="320" />
+  </a>
+</div>
+
+⭐ **Prática de Design: 10,0** — e o boletim completo (incluindo a recuperação em Matemática Discreta) está aqui: **[Minha evolução na FATEC — transparência total](https://vinicalsouza.github.io/blog-vinicius/fatec-transparencia.html)**
+
+> Fonte: notas oficiais do SIGA — Centro Paula Souza, consultadas em 08/12/2026. Semestre em curso; a página é atualizada a cada boletim novo.
