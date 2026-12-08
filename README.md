@@ -24,7 +24,7 @@
 - [Patas & Cia Pet Shop](https://vinicalsouza.github.io/patas-e-cia-petshop/) — site de demonstração para pet shop e clínica veterinária (dez. 2026)
 - [LUMIÈRE Cosméticos Premium](https://vinicalsouza.github.io/lumiere-beauty/) — site de demonstração para boutique de cosméticos de luxo e maquiagem premium (dez. 2026)
 - - ContaCerta Contabilidade (contabilidade) — https://vinicalsouza.github.io/contacerta-contabilidade/ (dez. 2026)
-
+- [Torque Prime Oficina Mecânica](https://vinicalsouza.github.io/torque-prime-oficina/) — site de demonstração para oficina mecânica (dez. 2026)
 ## Trajetória
 
 Atuo em TI desde 2010.
