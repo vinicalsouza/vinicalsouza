@@ -1,6 +1,12 @@
-# Olá! Eu sou o Vinícius Almendanha 👋
+## 👋 Olá, eu sou o Vinícius Almendanha de Souza
 
-**Analista de Suporte de TI (10+ anos) | Crio sites para empresas em HTML, CSS e JavaScript**
+💻 Analista de Suporte de TI há 10+ anos (infraestrutura, redes, Windows/Active Directory, RFID, VoIP) — Friboi/JBS, Mercado Livre, Premium Agrolave
+🎓 Cursando Sistemas para Internet na FATEC São Roque (3º semestre em 2027)
+🌐 Desenvolvedor Front-End: **16 sites publicados** neste perfil — HTML, CSS e JavaScript puro, responsivos e validados no W3C com 0 erros
+⚙️ Interatividade de verdade: simuladores de agendamento, honorários e orçamento, carrinho com pedido por WhatsApp e catálogos com busca e filtros — lógica de programação aplicada, sem frameworks
+🎨 Nota 10,0 em Prática de Design (FATEC) · sites com práticas de acessibilidade
+✍️ Autor do Blog Forja Tech (artigo de tecnologia todo dia) e de ebooks sobre TI e carreira
+📍 São Roque-SP · inglês básico (em estudo)
 
 **Contato:** [LinkedIn](https://www.linkedin.com/in/vinícius-almendanha-de-souza-00708748/) · [WhatsApp](https://wa.me/5511963405606)
 
@@ -15,15 +21,12 @@
 - [Rocha Imóveis](https://vinicalsouza.github.io/rocha-imoveis/) — site de imobiliária com filtros de imóveis em JavaScript (dez. 2026)
 - [TechFix Assistência Técnica](https://vinicalsouza.github.io/techfix-assistencia/) — site de assistência técnica com simulador de orçamento (dez. 2026)
 - [Point Burger — Cardápio Digital](https://vinicalsouza.github.io/point-burger-cardapio/) — cardápio digital com sacola de pedidos e checkout via WhatsApp (dez. 2026)
-- 
 - [Lenha & Fornalha](https://vinicalsouza.github.io/lenha-e-fornalha/) — site de demonstração para restaurante mineiro rústico (comida de fogão a lenha) (dez. 2026)
 - [terraform-aws-workshop](https://github.com/vinicalsouza/terraform-aws-workshop) — 3 projetos Terraform para AWS feitos no workshop: VPC com EC2 e Nginx, site estático com S3 e CloudFront, e API serverless com Lambda e API Gateway
-
 - [TV Serra Viva](https://vinicalsouza.github.io/tv-serra-viva/) — portal para emissora de TV regional (dez. 2026)
-
 - [Patas & Cia Pet Shop](https://vinicalsouza.github.io/patas-e-cia-petshop/) — site de demonstração para pet shop e clínica veterinária (dez. 2026)
 - [LUMIÈRE Cosméticos Premium](https://vinicalsouza.github.io/lumiere-beauty/) — site de demonstração para boutique de cosméticos de luxo e maquiagem premium (dez. 2026)
-- - ContaCerta Contabilidade (contabilidade) — https://vinicalsouza.github.io/contacerta-contabilidade/ (dez. 2026)
+- ContaCerta Contabilidade (contabilidade) — https://vinicalsouza.github.io/contacerta-contabilidade/ (dez. 2026)
 - [Torque Prime Oficina Mecânica](https://vinicalsouza.github.io/torque-prime-oficina/) — site de demonstração para oficina mecânica (dez. 2026)
 ## Trajetória
 
