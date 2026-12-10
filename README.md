@@ -2,7 +2,7 @@
 
 💻 Analista de Suporte de TI há 10+ anos (infraestrutura, redes, Windows/Active Directory, RFID, VoIP) — Friboi/JBS, Mercado Livre, Premium Agrolave
 🎓 Cursando Sistemas para Internet na FATEC São Roque (3º semestre em 2027)
-🌐 Desenvolvedor Front-End: **17 sites publicados** neste perfil — HTML, CSS e JavaScript puro, responsivos e validados no W3C com 0 erros
+🌐 Desenvolvedor Front-End: **18 sites publicados** neste perfil — HTML, CSS e JavaScript puro, responsivos e validados no W3C com 0 erros
 ⚙️ Interatividade de verdade: simuladores de agendamento, honorários e orçamento, carrinho com pedido por WhatsApp e catálogos com busca e filtros — lógica de programação aplicada, sem frameworks
 🎨 Nota 10,0 em Prática de Design (FATEC) · sites com práticas de acessibilidade
 ✍️ Autor do Blog Forja Tech (artigo de tecnologia todo dia) e de ebooks sobre TI e carreira
@@ -29,6 +29,7 @@
 - ContaCerta Contabilidade (contabilidade) — https://vinicalsouza.github.io/contacerta-contabilidade/ (dez. 2026)
 - [Torque Prime Oficina Mecânica](https://vinicalsouza.github.io/torque-prime-oficina/) — site de demonstração para oficina mecânica (dez. 2026)
 - [Bella Massa Pizzaria](https://vinicalsouza.github.io/bella-massa-pizzaria/) — site de demonstração para pizzaria e delivery (dez. 2026)
+- [Sorriso Prime Odontologia](https://vinicalsouza.github.io/sorriso-prime-odontologia/) — site de demonstração para clínica odontológica (dez. 2026)
 ## Trajetória
 
 Atuo em TI desde 2010.
