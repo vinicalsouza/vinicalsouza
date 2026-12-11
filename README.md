@@ -59,3 +59,19 @@ Mostro minhas notas porque meu trabalho com clientes é assim: 100% transparente
 ⭐ **Prática de Design: 10,0** — e o boletim completo (incluindo a recuperação em Matemática Discreta) está aqui: **[Minha evolução na FATEC — transparência total](https://vinicalsouza.github.io/blog-vinicius/fatec-transparencia.html)**
 
 > Fonte: notas oficiais do SIGA — Centro Paula Souza, consultadas em 08/12/2026. Semestre em curso; a página é atualizada a cada boletim novo.
+
+
+---
+## 🎓 Formação — FATEC São Roque
+
+Tecnologia em Sistemas para Internet (desde 2026, período noturno).
+
+**2º semestre — aprovadas por nota e frequência (SIGA):**
+- Prática de Design — 10,0
+- Inglês II — 7,7
+- Matemática Discreta — 6,5 (com superação na recuperação)
+- Redes e Internet — 6,0
+
+**Em fechamento no SIGA:** Estruturas de Dados (média 6,0 e 100% de frequência, aguardando virada de status), Legislação Aplicada à Internet e Padrões de Projeto de Sítios Internet II.
+
+Competências em desenvolvimento no curso: design de interface (Figma), HTML/CSS, redes e desenvolvimento web — somadas a mais de 10 anos de experiência em suporte de TI, infraestrutura e redes.
