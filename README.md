@@ -72,6 +72,6 @@ Tecnologia em Sistemas para Internet (desde 2026, período noturno).
 - Matemática Discreta — 6,5 (com superação na recuperação)
 - Redes e Internet — 6,0
 
-**Em fechamento no SIGA:** Estruturas de Dados (média 6,0 e 100% de frequência, aguardando virada de status), Legislação Aplicada à Internet e Padrões de Projeto de Sítios Internet II.
+**Em fechamento no SIGA:** Estruturas de Dados (média 6,0 e 100% de frequência, aguardando virada de status).
 
 Competências em desenvolvimento no curso: design de interface (Figma), HTML/CSS, redes e desenvolvimento web — somadas a mais de 10 anos de experiência em suporte de TI, infraestrutura e redes.
