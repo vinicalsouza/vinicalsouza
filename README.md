@@ -71,6 +71,7 @@ Tecnologia em Sistemas para Internet (desde 2026, período noturno).
 - Inglês II — 7,7
 - Matemática Discreta — 6,5 (com superação na recuperação)
 - Redes e Internet — 6,0
+
 1º semestre (concluído) — aprovado em: Criação de Conteúdo na Web 9,5 · Bases da Internet 9,1 · Design Digital 8,7 · Inglês I 8,1 · Padrões de Projeto de Sítios Internet I 6,5 · Algoritmos e Lógica de Programação 6,3.
 
 **Em fechamento no SIGA:** Estruturas de Dados (média 6,0 e 100% de frequência, aguardando virada de status).
