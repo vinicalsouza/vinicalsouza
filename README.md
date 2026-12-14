@@ -2,7 +2,7 @@
 
 💻 Analista de Suporte de TI há 10+ anos (infraestrutura, redes, Windows/Active Directory, RFID, VoIP) — Friboi/JBS, Mercado Livre, Premium Agrolave
 🎓 Cursando Sistemas para Internet na FATEC São Roque (3º semestre em 2027)
-🌐 Desenvolvedor Front-End: **21 sites publicados** neste perfil — HTML, CSS e JavaScript puro, responsivos e validados no W3C com 0 erros
+🌐 Desenvolvedor Front-End: **22 sites publicados** neste perfil — HTML, CSS e JavaScript puro, responsivos e validados no W3C com 0 erros
 ⚙️ Interatividade de verdade: simuladores de agendamento, honorários e orçamento, carrinho com pedido por WhatsApp e catálogos com busca e filtros — lógica de programação aplicada, sem frameworks
 🎨 Nota 10,0 em Prática de Design (FATEC) · sites com práticas de acessibilidade
 ✍️ Autor do Blog Forja Tech (artigo de tecnologia todo dia) e de ebooks sobre TI e carreira
@@ -32,7 +32,9 @@
 - [Sorriso Prime Odontologia](https://vinicalsouza.github.io/sorriso-prime-odontologia/) — site de demonstração para clínica odontológica (dez. 2026)
 -  [Rumo Certo Autoescola](https://vinicalsouza.github.io/rumo-certo-autoescola/) — site de demonstração para autoescola fictícia em São Roque-SP (dez. 2026)
 -  [Visão Clara Ótica](https://vinicalsouza.github.io/visao-clara-otica/) — site de demonstração para ótica fictícia em São Roque-SP (dez. 2026)
--  [Flor & Encanto Floricultura](https://vinicalsouza.github.io/flor-e-encanto-floricultura/) — site de demonstração para floricultura fictícia em São Roque-SP, com catálogo de buquês e arranjos, busca e filtros por ocasião e simulador "Monte seu arranjo" (dez. 2026)
+-  [Flor & Encanto Floricultura](https://vinicalsouza.github.io/flor-e-encanto-floricultura/) — site de demonstração para floricultura fictícia em São Roque-SP, com catálogo de buquês e arranjos, busca e
+-  filtros por ocasião e simulador "Monte seu arranjo" (dez. 2026)
+- [Brilho Certo Limpeza](https://vinicalsouza.github.io/brilho-certo-limpeza/) — site de demonstração para empresa de limpeza residencial e comercial fictícia em São Roque-SP, com catálogo de serviços com busca e filtros e simulador de orçamento (dez. 2026)
 ## Trajetória
 
 Atuo em TI desde 2010.
