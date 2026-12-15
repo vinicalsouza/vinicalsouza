@@ -83,3 +83,13 @@ Tecnologia em Sistemas para Internet (desde 2026, período noturno).
 **Em fechamento no SIGA:** Estruturas de Dados (média 6,0 e 100% de frequência, aguardando virada de status).
 
 Competências em desenvolvimento no curso: design de interface (Figma), HTML/CSS, redes e desenvolvimento web — somadas a mais de 10 anos de experiência em suporte de TI, infraestrutura e redes.
+
+---
+
+## 🎓 Formação e Certificações
+
+- **Técnico em Informática** — ETEC Profª Ermelinda Giannini Teixeira (2012)
+- **Sistemas para Internet** — Fatec São Roque (em andamento)
+- **CCNA Módulos 1 e 2 (Routing & Switching)** — Cisco Networking Academy (2023)
+- **Aspirante a Oficial da Reserva (NPOR)** — Exército Brasileiro (2005)
+- **Conferência MVP** — Fatec São Roque / UNIP Campus Vergueiro (2026)
