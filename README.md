@@ -2,7 +2,7 @@
 
 💻 Analista de Suporte de TI há 10+ anos (infraestrutura, redes, Windows/Active Directory, RFID, VoIP) — Friboi/JBS, Mercado Livre, Premium Agrolave
 🎓 Cursando Sistemas para Internet na FATEC São Roque (3º semestre em 2027)
-🌐 Desenvolvedor Front-End: **25 sites publicados** neste perfil — HTML, CSS e JavaScript puro, responsivos e validados no W3C com 0 erros
+🌐 Desenvolvedor Front-End: **26 sites publicados** neste perfil — HTML, CSS e JavaScript puro, responsivos e validados no W3C com 0 erros
 ⚙️ Interatividade de verdade: simuladores de agendamento, honorários e orçamento, carrinho com pedido por WhatsApp e catálogos com busca e filtros — lógica de programação aplicada, sem frameworks
 🎨 Nota 10,0 em Prática de Design (FATEC) · sites com práticas de acessibilidade
 ✍️ Autor do Blog Forja Tech (artigo de tecnologia todo dia) e de ebooks sobre TI e carreira
@@ -38,7 +38,7 @@
 - [Volt Prime Eletricista](https://vinicalsouza.github.io/volt-prime-eletricista/) — site de demonstração para eletricista e serviços residenciais em São Roque-SP, com catálogo de serviços com busca e filtros e simulador de orçamento por serviço, pontos e urgência (dez. 2026)
 - [Celebra Festas & Eventos](https://vinicalsouza.github.io/celebra-festas-eventos/) — site de demonstração para buffet e eventos fictício em São Roque-SP, com catálogo de pacotes com busca e filtros e simulador de orçamento de evento (dez. 2026)
 - [Luz & Foco Fotografia](https://vinicalsouza.github.io/luz-e-foco-fotografia/) — site de demonstração para estúdio fotográfico fictício em São Roque-SP, com catálogo de ensaios com busca e filtros e simulador de orçamento (dez. 2026)
-
+- [Essência Modas](https://vinicalsouza.github.io/essencia-modas/) — site de demonstração para loja de roupas fictícia em São Roque-SP, com filtro por categoria, busca na coleção e simulador "Monte seu look" (dez. 2026) — site #26
 ## Trajetória
 
 Atuo em TI desde 2010.
@@ -95,3 +95,4 @@ Competências em desenvolvimento no curso: design de interface (Figma), HTML/CSS
 - **CCNA Módulos 1 e 2 (Routing & Switching)** — Cisco Networking Academy (2023)
 - **Aspirante a Oficial da Reserva (NPOR)** — Exército Brasileiro (2005)
 - **Conferência MVP** — Fatec São Roque / UNIP Campus Vergueiro (2026)
+ [Essência Modas](https://vinicalsouza.github.io/essencia-modas/) — site de demonstração para loja de roupas fictícia em São Roque-SP, com filtro por categoria, busca na coleção e simulador "Monte seu look" (dez. 2026) —  [Essência Modas](https://vinicalsouza.github.io/essencia-modas/) — site de demonstração para loja de roupas fictícia em São Roque-SP, com filtro por categoria, busca na coleção e simulador "Monte seu look" (dez. 2026) — site 
