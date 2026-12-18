@@ -95,4 +95,4 @@ Competências em desenvolvimento no curso: design de interface (Figma), HTML/CSS
 - **CCNA Módulos 1 e 2 (Routing & Switching)** — Cisco Networking Academy (2023)
 - **Aspirante a Oficial da Reserva (NPOR)** — Exército Brasileiro (2005)
 - **Conferência MVP** — Fatec São Roque / UNIP Campus Vergueiro (2026)
- [Essência Modas](https://vinicalsouza.github.io/essencia-modas/) — site de demonstração para loja de roupas fictícia em São Roque-SP, com filtro por categoria, busca na coleção e simulador "Monte seu look" (dez. 2026) —  [Essência Modas](https://vinicalsouza.github.io/essencia-modas/) — site de demonstração para loja de roupas fictícia em São Roque-SP, com filtro por categoria, busca na coleção e simulador "Monte seu look" (dez. 2026) — site 
+ 
