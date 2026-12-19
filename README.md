@@ -2,7 +2,7 @@
 
 💻 Analista de Suporte de TI há 10+ anos (infraestrutura, redes, Windows/Active Directory, RFID, VoIP) — Friboi/JBS, Mercado Livre, Premium Agrolave
 🎓 Cursando Sistemas para Internet na FATEC São Roque (3º semestre em 2027)
-🌐 Desenvolvedor Front-End: **26 sites publicados** neste perfil — HTML, CSS e JavaScript puro, responsivos e validados no W3C com 0 erros
+🌐 Desenvolvedor Front-End: **27 sites publicados** neste perfil — HTML, CSS e JavaScript puro, responsivos e validados no W3C com 0 erros
 ⚙️ Interatividade de verdade: simuladores de agendamento, honorários e orçamento, carrinho com pedido por WhatsApp e catálogos com busca e filtros — lógica de programação aplicada, sem frameworks
 🎨 Nota 10,0 em Prática de Design (FATEC) · sites com práticas de acessibilidade
 ✍️ Autor do Blog Forja Tech (artigo de tecnologia todo dia) e de ebooks sobre TI e carreira
@@ -39,6 +39,8 @@
 - [Celebra Festas & Eventos](https://vinicalsouza.github.io/celebra-festas-eventos/) — site de demonstração para buffet e eventos fictício em São Roque-SP, com catálogo de pacotes com busca e filtros e simulador de orçamento de evento (dez. 2026)
 - [Luz & Foco Fotografia](https://vinicalsouza.github.io/luz-e-foco-fotografia/) — site de demonstração para estúdio fotográfico fictício em São Roque-SP, com catálogo de ensaios com busca e filtros e simulador de orçamento (dez. 2026)
 - [Essência Modas](https://vinicalsouza.github.io/essencia-modas/) — site de demonstração para loja de roupas fictícia em São Roque-SP, com filtro por categoria, busca na coleção e simulador "Monte seu look" (dez. 2026) — site #26
+- [Brisa Limpa Lavanderia](https://vinicalsouza.github.io/brisa-limpa-lavanderia/) — site de demonstração para lavanderia fictícia em São Roque-SP, com catálogo de serviços com busca e filtros e simulador de pedido por quilo (dez. 2026) — site #27
+
 ## Trajetória
 
 Atuo em TI desde 2010.
