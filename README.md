@@ -59,17 +59,17 @@ Atuo em TI desde 2010.
 
 ## 🎓 Desempenho na FATEC — transparência total
 
-Mostro minhas notas porque meu trabalho com clientes é assim: 100% transparente. Boletim parcial do 2º semestre de **Sistemas para Internet — FATEC São Roque**, direto do SIGA (Centro Paula Souza):
+Mostro minhas notas porque meu trabalho com clientes é assim: 100% transparente. Boletim do 2º semestre (concluído — todas as disciplinas aprovadas) de **Sistemas para Internet — FATEC São Roque**, direto do SIGA (Centro Paula Souza):
 
 <div align="center">
   <a href="https://vinicalsouza.github.io/blog-vinicius/fatec-transparencia.html">
-    <img src="https://vinicalsouza.github.io/blog-vinicius/assets/selo-fatec.jpg" alt="Selo Desempenho FATEC: nota 10,0 em Prática de Design — Sistemas para Internet, FATEC São Roque (boletim parcial, 2º semestre em curso)" width="320" />
+    <img src="https://vinicalsouza.github.io/blog-vinicius/assets/selo-fatec.jpg" alt="Selo Desempenho FATEC: nota 10,0 em Prática de Design — Sistemas para Internet, FATEC São Roque (2º semestre concluído)" width="320" />
   </a>
 </div>
 
 ⭐ **Prática de Design: 10,0** — e o boletim completo (incluindo a recuperação em Matemática Discreta) está aqui: **[Minha evolução na FATEC — transparência total](https://vinicalsouza.github.io/blog-vinicius/fatec-transparencia.html)**
 
-> Fonte: notas oficiais do SIGA — Centro Paula Souza, consultadas em 08/12/2026. Semestre em curso; a página é atualizada a cada boletim novo.
+> Fonte: histórico oficial do SIGA — Centro Paula Souza, consultado em 27/12/2026: 2º semestre concluído, todas as disciplinas aprovadas. A página é atualizada a cada boletim novo.
 
 
 ---
@@ -82,10 +82,9 @@ Tecnologia em Sistemas para Internet (desde 2026, período noturno).
 - Inglês II — 7,7
 - Matemática Discreta — 6,5 (com superação na recuperação)
 - Redes e Internet — 6,0
+- Estruturas de Dados — 6,0
 
 1º semestre (concluído) — aprovado em: Criação de Conteúdo na Web 9,5 · Bases da Internet 9,1 · Design Digital 8,7 · Inglês I 8,1 · Padrões de Projeto de Sítios Internet I 6,5 · Algoritmos e Lógica de Programação 6,3.
-
-**Em fechamento no SIGA:** Estruturas de Dados (média 6,0 e 100% de frequência, aguardando virada de status).
 
 Competências em desenvolvimento no curso: design de interface (Figma), HTML/CSS, redes e desenvolvimento web — somadas a mais de 10 anos de experiência em suporte de TI, infraestrutura e redes.
 
